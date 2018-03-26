@@ -25,14 +25,16 @@
 * https://learnxinyminutes.com/
 * http://sqlzoo.net/
 * https://habrahabr.ru/
+* https://myrusakov.ru/php-osnovy.html
+* https://stackoverflow.com/
 
 # Поради сеньйорів JavaScript
 * https://dou.ua/lenta/articles/senior-frontend-tips/
-
 * https://www.quora.com/How-do-I-stray-away-from-being-lazy-and-become-a-good-programmer
 * https://toster.ru/q/192871
 * https://toster.ru/q/193559
 * https://habrahabr.ru/post/342156/
+* https://toster.ru/q/513117
 
 # Англійська
 * https://lingualeo.com/ru/dashboard
