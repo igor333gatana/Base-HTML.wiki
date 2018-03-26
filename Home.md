@@ -21,9 +21,17 @@
 * https://www.quora.com/How-do-I-stray-away-from-being-lazy-and-become-a-good-programmer
 * https://toster.ru/q/192871
 * https://toster.ru/q/193559
+* https://habrahabr.ru/post/342156/
 
 # Англійська
 * https://lingualeo.com/ru/dashboard
 
 # Клавішні скорочення
 * Еммет https://webdesign-master.ru/blog/html-css/2.html
+
+# Корисний CSS
+* Генератор кольорів http://www.colorzilla.com/gradient-editor/
+* http://enjoycss.com/
+* Фонт Авесом іконки https://fontawesome.com/icons?d=gallery
+* Бутстреп іконки https://getbootstrap.com/docs/3.3/components/
+* Шрифти https://fonts.google.com/
