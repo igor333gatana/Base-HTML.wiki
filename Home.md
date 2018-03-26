@@ -6,3 +6,10 @@
 
 # Навчальні платформи
 * https://www.sololearn.com/
+* https://www.w3schools.com/
+* https://learn.javascript.ru/
+* https://tutsplus.com/
+* https://www.codecademy.com/
+* https://webref.ru/
+* https://www.udemy.com/
+* 
