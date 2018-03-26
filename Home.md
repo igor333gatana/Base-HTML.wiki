@@ -1,3 +1,6 @@
+# ЦІЛЬ
+* https://github.com/kamranahmedse/developer-roadmap
+
 # Онлайн редактор JavaScript
 * https://jsfiddle.net/
 * https://codepen.io/
@@ -8,7 +11,7 @@
 * https://proglib.io/p/prog-exercises/
 * https://proglib.io/p/27-puzzle-websites-to-sharpen-your-skills/
 
-# Навчальні платформи
+# Навчальні платформи: сайти
 * https://www.sololearn.com/
 * https://www.w3schools.com/
 * https://learn.javascript.ru/
@@ -17,6 +20,8 @@
 * https://webref.ru/
 * https://www.udemy.com/
 * https://www.safaribooksonline.com/
+* https://htmlacademy.ru/program
+* https://ruseller.com/lessons.php?rub=1&id=2392
 
 # Поради сеньйорів JavaScript
 * https://dou.ua/lenta/articles/senior-frontend-tips/
@@ -37,3 +42,9 @@
 * Фонт Авесом іконки https://fontawesome.com/icons?d=gallery
 * Бутстреп іконки https://getbootstrap.com/docs/3.3/components/
 * Шрифти https://fonts.google.com/
+* Бутстреп фішки https://www.creative-tim.com/bootstrap-cheat-sheet/?
+* Бутстреп фішки https://hackerthemes.com/bootstrap-cheatsheet/#form-control-lg
+* https://www.cssmatic.com/box-shadow
+
+# Корисний HTML
+* https://www.w3resource.com/html-css-exercise/basic/
