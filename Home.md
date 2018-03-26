@@ -2,8 +2,11 @@
 * https://jsfiddle.net/
 * https://codepen.io/
 
-# Сборник задач по программированию, Златопольский
-* http://school272.ucoz.ru/TeachersWorks/Kononov/sbornik_zadach_po_programmiroaniyu.pdf
+# Навчання: література і задачі
+* Сборник задач по программированию, Златопольский http://school272.ucoz.ru/TeachersWorks/Kononov/sbornik_zadach_po_programmiroaniyu.pdf
+* https://gist.github.com/codedokode/ce30e7a036f18f416ae0
+* https://proglib.io/p/prog-exercises/
+* https://proglib.io/p/27-puzzle-websites-to-sharpen-your-skills/
 
 # Навчальні платформи
 * https://www.sololearn.com/
@@ -14,7 +17,6 @@
 * https://webref.ru/
 * https://www.udemy.com/
 * https://www.safaribooksonline.com/
-* 
 
 # Поради сеньйорів JavaScript
 * https://dou.ua/lenta/articles/senior-frontend-tips/
