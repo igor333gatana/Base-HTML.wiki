@@ -1,5 +1,6 @@
 # Онлайн редактор JavaScript
 * https://jsfiddle.net/
+* https://codepen.io/
 
 # Сборник задач по программированию, Златопольский
 * http://school272.ucoz.ru/TeachersWorks/Kononov/sbornik_zadach_po_programmiroaniyu.pdf
@@ -12,7 +13,17 @@
 * https://www.codecademy.com/
 * https://webref.ru/
 * https://www.udemy.com/
+* https://www.safaribooksonline.com/
 * 
 
 # Поради сеньйорів JavaScript
 * https://dou.ua/lenta/articles/senior-frontend-tips/
+* https://www.quora.com/How-do-I-stray-away-from-being-lazy-and-become-a-good-programmer
+* https://toster.ru/q/192871
+* https://toster.ru/q/193559
+
+# Англійська
+* https://lingualeo.com/ru/dashboard
+
+# Клавішні скорочення
+* Еммет https://webdesign-master.ru/blog/html-css/2.html
