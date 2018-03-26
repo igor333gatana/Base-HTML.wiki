@@ -22,9 +22,13 @@
 * https://www.safaribooksonline.com/
 * https://htmlacademy.ru/program
 * https://ruseller.com/lessons.php?rub=1&id=2392
+* https://learnxinyminutes.com/
+* http://sqlzoo.net/
+* https://habrahabr.ru/
 
 # Поради сеньйорів JavaScript
 * https://dou.ua/lenta/articles/senior-frontend-tips/
+
 * https://www.quora.com/How-do-I-stray-away-from-being-lazy-and-become-a-good-programmer
 * https://toster.ru/q/192871
 * https://toster.ru/q/193559
@@ -45,6 +49,11 @@
 * Бутстреп фішки https://www.creative-tim.com/bootstrap-cheat-sheet/?
 * Бутстреп фішки https://hackerthemes.com/bootstrap-cheatsheet/#form-control-lg
 * https://www.cssmatic.com/box-shadow
+* Приорітет стилів і наслідування http://vanseodesign.com/css/css-specificity-inheritance-cascaade/
+* Контекст стекірування https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index/The_stacking_context
 
 # Корисний HTML
 * https://www.w3resource.com/html-css-exercise/basic/
+
+# Гімнастика для очей
+* http://fit4brain.com/8909
