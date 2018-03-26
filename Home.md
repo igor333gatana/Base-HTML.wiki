@@ -13,3 +13,6 @@
 * https://webref.ru/
 * https://www.udemy.com/
 * 
+
+# Поради сеньйорів JavaScript
+* https://dou.ua/lenta/articles/senior-frontend-tips/
