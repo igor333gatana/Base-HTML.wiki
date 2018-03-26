@@ -1,1 +1,1 @@
-Welcome to the Base-HTML wiki!
+https://jsfiddle.net/
